@@ -1,0 +1,2 @@
+var e=document.querySelector("table").querySelectorAll("thead tr, tbody tr, tfoot tr"),l=!0,r=!1,t=void 0;try{for(var o,n=e[Symbol.iterator]();!(l=(o=n.next()).done);l=!0){var a=o.value;if(a.cells.length>=2){var c=a.cells[1].cloneNode(!0),y=a.cells[a.cells.length-1];a.insertBefore(c,y)}}}catch(e){r=!0,t=e}finally{try{l||null==n.return||n.return()}finally{if(r)throw t}}
+//# sourceMappingURL=index.44aff5b9.js.map
